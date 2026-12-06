@@ -7509,5 +7509,201 @@ footer { border-top: 4px double var(--gold); }
 }
 </style>
 
+
+<!-- PROJECT: IMPERIAL ACADEMIA / THE GRAND REIRO ROMANTIQUE -->
+<style id="imperial-academia-grand-refinement">
+:root{
+ --ia-ivory:#f7f1e7;--ia-paper:#fffaf2;--ia-wine:#70283d;--ia-wine-deep:#421b2a;
+ --ia-gold:#b69a61;--ia-gold-pale:#e2d0a2;--ia-ink:#30252b;--ia-muted:#77666a;
+ --ia-rule:rgba(145,105,75,.25);--ia-shadow:0 18px 48px rgba(55,31,34,.10);
+}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{
+ color:var(--ia-ink);
+ background:
+  radial-gradient(ellipse at 50% -8%,rgba(255,255,255,.96),transparent 54%),
+  radial-gradient(ellipse at 100% 46%,rgba(182,154,97,.075),transparent 34%),
+  repeating-linear-gradient(90deg,transparent 0 119px,rgba(112,40,61,.018) 120px,transparent 121px),
+  var(--ia-ivory);
+ letter-spacing:.025em;
+}
+body:before{opacity:.018}
+body:after{pointer-events:none;z-index:9980;border:1px solid rgba(182,154,97,.18);outline:1px solid rgba(182,154,97,.07);outline-offset:-6px}
+::selection{background:var(--ia-wine);color:#fffaf2}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid var(--ia-gold)!important;outline-offset:4px!important}
+
+/* Entrance: a quiet threshold into the university */
+#entrance{background:radial-gradient(ellipse at 50% 38%,#59313a 0%,#321e28 56%,#1d151a 100%)}
+.entrance-inner{position:relative;padding:30px 42px}
+.entrance-inner:before,.entrance-inner:after{content:"";position:absolute;inset:0;border:1px solid rgba(226,208,162,.42);pointer-events:none}
+.entrance-inner:after{inset:7px;border-color:rgba(226,208,162,.16)}
+.entrance-mark{font-size:62px;text-shadow:0 0 28px rgba(226,208,162,.2)}
+.entrance-title{font-size:clamp(17px,3vw,22px);letter-spacing:.42em}
+.entrance-enter{margin-top:4px;padding:12px 34px;border-color:var(--ia-gold-pale);letter-spacing:.25em}
+.entrance-enter:hover{background:var(--ia-gold-pale);color:var(--ia-wine-deep)}
+
+/* Official masthead */
+.site-header{
+ background:linear-gradient(115deg,#fffaf2 0%,#f1e7d8 52%,#fbf6ec 100%);
+ color:var(--ia-ink);border-bottom:4px double var(--ia-gold);
+ box-shadow:0 9px 28px rgba(58,35,35,.08)
+}
+.header-top{max-width:1380px;padding:34px clamp(20px,4vw,54px) 29px;align-items:center}
+.university-name{gap:25px}
+.university-mark{
+ width:72px;height:72px;flex:none;position:relative;
+ color:var(--ia-gold-pale);border:1px solid var(--ia-gold);
+ outline:1px solid rgba(182,154,97,.42);outline-offset:5px;
+ background:radial-gradient(circle at 38% 32%,#93495b,#5a2034 75%);
+ box-shadow:inset 0 0 0 5px rgba(255,250,242,.08),0 5px 18px rgba(66,27,42,.13)
+}
+.university-mark:before{content:"";position:absolute;inset:7px;border:1px solid rgba(226,208,162,.55);border-radius:50%}
+.university-mark:after{content:"";position:absolute;inset:13px;border:1px dotted rgba(226,208,162,.45);border-radius:50%}
+.university-text h1{color:var(--ia-wine-deep);font-size:clamp(19px,2.8vw,30px);letter-spacing:.2em;line-height:1.55}
+.university-text p{color:#806b68;letter-spacing:.28em;font-size:9px}
+.header-meta{color:#745e61;line-height:2.1}
+.imperial-clock{color:var(--ia-wine)}
+.clock-label{color:#987d4e}
+.main-nav{background:rgba(255,250,242,.88);border-top:1px solid rgba(182,154,97,.38)}
+.main-nav-inner{max-width:1380px;gap:2px;padding:0 12px}
+.main-nav a{color:#603342;padding:14px clamp(8px,1.2vw,17px);font-size:10px;letter-spacing:.12em}
+.main-nav a:after{height:2px;background:var(--ia-gold)}
+.main-nav a:hover{color:var(--ia-wine)}
+.main-nav a:hover:after{width:64%;left:18%}
+
+/* Hero: editorial cover with a fine double frame */
+.hero{
+ min-height:min(760px,74vw);position:relative;
+ background:
+  linear-gradient(90deg,rgba(47,20,31,.91) 0%,rgba(65,27,42,.78) 43%,rgba(65,27,42,.22) 100%),
+  var(--hero-image,url("images/university-main.jpg")) center 46%/cover no-repeat;
+}
+.hero:after{content:"";position:absolute;inset:18px;border:1px solid rgba(226,208,162,.52);outline:1px solid rgba(226,208,162,.18);outline-offset:-7px;pointer-events:none;z-index:1}
+.hero:before{color:rgba(255,250,242,.045);right:5%;top:-10%;font-size:min(42vw,620px)}
+.hero-content{width:min(1160px,86%);padding:75px 0;z-index:2}
+.hero-kicker{color:#e4d09d;font-size:10px;letter-spacing:.48em}
+.hero h2{font-size:clamp(43px,7.4vw,88px);line-height:1.38;letter-spacing:.2em;text-shadow:0 5px 25px rgba(0,0,0,.28)}
+.hero-subtitle{color:#e7d8c7;letter-spacing:.35em;font-size:12px}
+.hero-description{max-width:620px;color:#f2e8dc;font-size:13px;line-height:2.55}
+.hero-button{position:relative;border:1px solid var(--ia-gold-pale);background:rgba(54,23,36,.24);padding:14px 36px;letter-spacing:.22em}
+.hero-button:after{content:"　›";color:var(--ia-gold-pale);font-size:16px}
+.hero-button:hover{background:var(--ia-gold-pale);color:var(--ia-wine-deep)}
+
+/* Section typography and spacing */
+.section{max-width:1320px;padding:clamp(72px,8vw,116px) clamp(20px,3vw,42px)}
+.section-heading{margin-bottom:58px}
+.section-kicker{color:#9b7947;font-size:9px;letter-spacing:.5em}
+.section-title{color:var(--ia-wine-deep);font-size:clamp(29px,4vw,45px);letter-spacing:.2em;line-height:1.65}
+.section-rule{width:132px;margin:22px auto;background:linear-gradient(90deg,transparent,var(--ia-gold),transparent)}
+.section-rule:before,.section-rule:after{content:"";position:absolute;top:-3px;width:6px;height:6px;border:1px solid var(--ia-gold);background:var(--ia-ivory);transform:rotate(45deg)}
+.section-rule{position:relative}
+.section-rule:before{left:24px}.section-rule:after{right:24px}
+.section-description{max-width:790px;color:var(--ia-muted);font-size:12px;line-height:2.65}
+
+/* Cards: paper, hairline borders, subtle lift */
+.intro-grid,.faculty-grid{gap:24px}
+.intro-card,.faculty-card,.person-card,.library-card,.star-card,.generation-person,.arg2-card{
+ border:1px solid rgba(182,154,97,.38);border-radius:2px;box-shadow:0 9px 26px rgba(55,31,34,.055)
+}
+.intro-card{padding:42px 34px;background:linear-gradient(145deg,rgba(255,252,246,.98),rgba(238,227,210,.78))}
+.intro-card:before{color:var(--ia-gold);font-size:18px}
+.intro-card:after{content:"";position:absolute;left:18px;right:18px;bottom:13px;height:1px;background:linear-gradient(90deg,transparent,rgba(182,154,97,.5),transparent)}
+.intro-card h3,.faculty-card h3{color:var(--ia-wine);letter-spacing:.16em}
+.intro-card p,.faculty-card p{color:var(--ia-muted);line-height:2.45}
+.faculty-card{background:linear-gradient(145deg,#fffaf2,#f0e5d5);padding:40px 32px}
+.faculty-number{color:rgba(112,40,61,.075);font-family:"Shippori Mincho",serif}
+.intro-card:hover,.faculty-card:hover,.person-card:hover,.library-card:hover,.star-card:hover,.arg2-card:hover{transform:translateY(-5px);border-color:var(--ia-gold);box-shadow:var(--ia-shadow)}
+
+/* Listening salon */
+body:not(.night):not(.imperial-night) .gramophone-section{
+ color:var(--ia-ink);background:radial-gradient(ellipse at 12% 0%,rgba(255,255,255,.75),transparent 44%),linear-gradient(130deg,#eee1d0,#fbf5eb 52%,#e9d9c6);
+ border-top:1px solid rgba(182,154,97,.4);border-bottom:1px solid rgba(182,154,97,.4)
+}
+.gramophone-section:before{color:rgba(112,40,61,.045)}
+.gramophone-info h3{color:var(--ia-wine)}
+.gramophone-info p{color:var(--ia-muted);line-height:2.5}
+.gramophone{border-color:var(--ia-gold);background:radial-gradient(circle,#79414d,#3e202d 78%);box-shadow:inset 0 0 35px rgba(0,0,0,.3),0 18px 38px rgba(55,31,34,.18)}
+.gramophone-horn{background:radial-gradient(circle at 40% 40%,#e9d49f,#a17b46 52%,#4d2830 100%);border-color:#b9955b}
+.gramophone-btn{border-color:rgba(182,154,97,.8);background:rgba(255,250,242,.62);color:var(--ia-wine-deep)}
+.gramophone-btn:hover{background:var(--ia-wine);color:#fffaf2}
+.playlist-panel{background:rgba(255,250,242,.78);border-color:rgba(182,154,97,.45)}
+.playlist-item{color:var(--ia-ink);border-color:rgba(182,154,97,.24)}
+.playlist-item.active{background:rgba(112,40,61,.08);color:var(--ia-wine)}
+.playlist-item-actions button{color:var(--ia-wine)}
+.playlist-note{color:var(--ia-muted)}
+
+/* Timeline, biographies, archive */
+.history{background:linear-gradient(180deg,rgba(112,40,61,.035),transparent 76%)}
+.timeline{border-left-color:var(--ia-gold)}
+.timeline-item:before{border-color:var(--ia-wine);background:var(--ia-ivory)}
+.timeline-year,.person-category,.person-status{color:var(--ia-wine)}
+.timeline-title,.person-name{color:var(--ia-wine-deep)}
+.timeline-text,.person-reading,.person-description{color:var(--ia-muted)}
+.cultural-section{background:linear-gradient(180deg,rgba(182,154,97,.065),rgba(255,250,242,.18))}
+.people-grid{gap:28px}
+.person-card{background:linear-gradient(145deg,#fffaf2,#eee2d2)}
+.person-photo{background-color:#e9ddcb;border-bottom-color:rgba(182,154,97,.42)}
+.person-card-body{padding:32px 36px 38px}
+.person-name{letter-spacing:.16em}
+.person-more{border-color:var(--ia-gold);color:var(--ia-wine)}
+.person-more:hover{background:var(--ia-wine);color:#fffaf2}
+.category-btn{border-color:rgba(182,154,97,.45);background:rgba(255,250,242,.78);color:var(--ia-wine-deep)}
+.category-btn.active,.category-btn:hover{background:var(--ia-wine);border-color:var(--ia-wine);color:#fffaf2}
+.library-card,.library-result{background:linear-gradient(145deg,#fffaf2,#eee2d1);border-color:rgba(182,154,97,.4)}
+.news-list{border-top:1px solid var(--ia-gold)}
+.news-item{border-bottom:1px solid rgba(182,154,97,.3);padding:20px 12px}
+.news-item:hover{background:rgba(255,250,242,.72)}
+.news-date{color:#987849}.news-title{color:var(--ia-wine-deep)}
+
+/* Research terminals and archival overlays */
+#imperial-command-trigger,.ip-search-launch{border:1px solid var(--ia-gold)!important;border-radius:2px!important;background:linear-gradient(135deg,#762b42,#4b1d2d)!important;color:#fff8eb!important;box-shadow:0 9px 24px rgba(71,31,41,.18)!important;letter-spacing:.12em}
+#imperial-command-trigger:hover,.ip-search-launch:hover{background:#8b354b!important;transform:translateY(-2px)}
+.secret-investigation-entry{border-color:var(--ia-gold)!important;box-shadow:0 8px 24px rgba(55,31,34,.2)!important}
+footer{border-top:4px double var(--ia-gold)}
+.footer-inner{border-top-color:rgba(182,154,97,.38)}
+
+/* Responsive refinement */
+@media(max-width:760px){
+ body:after{inset:5px;outline-offset:-4px}
+ .header-top{padding:24px 20px 21px;gap:18px}
+ .university-name{gap:17px}
+ .university-mark{width:56px;height:56px;font-size:23px}
+ .university-text h1{font-size:clamp(16px,4.5vw,22px);letter-spacing:.08em}
+ .university-text p{font-size:8px;letter-spacing:.1em}
+ .header-meta{font-size:9px}
+ .main-nav-inner{padding:0 5px}
+ .main-nav a{font-size:9px;padding:11px 6px;letter-spacing:.07em}
+ .hero{min-height:570px}
+ .hero:after{inset:8px}
+ .hero-content{width:84%;padding:58px 0}
+ .hero h2{font-size:clamp(35px,9vw,58px);letter-spacing:.1em}
+ .hero-subtitle{font-size:10px;letter-spacing:.16em;line-height:2}
+ .hero-description{font-size:11px;line-height:2.3}
+ .section{padding:70px 20px}
+ .section-heading{margin-bottom:39px}
+ .section-title{font-size:clamp(25px,7vw,35px);letter-spacing:.1em}
+ .intro-grid,.faculty-grid,.people-grid{gap:15px}
+ .intro-card,.faculty-card{padding:29px 22px}
+ .gramophone-wrap{grid-template-columns:1fr;gap:30px}
+ .gramophone{width:min(300px,82vw)}
+ .person-card-body{padding:25px 22px 30px}
+}
+@media(max-width:480px){
+ .header-top{align-items:flex-start}
+ .header-meta{max-width:110px}
+ .university-name{gap:13px}
+ .university-mark{width:48px;height:48px;font-size:20px}
+ .university-text h1{font-size:15px;letter-spacing:.04em}
+ .university-text p{font-size:7px}
+ .hero{min-height:540px}
+ .hero-kicker{font-size:8px;letter-spacing:.28em}
+ .hero h2{font-size:35px}
+ .hero-button{padding:12px 22px;font-size:10px}
+}
+@media(prefers-reduced-motion:reduce){
+ *,*:before,*:after{scroll-behavior:auto!important;transition:none!important;animation-duration:.01ms!important;animation-iteration-count:1!important}
+}
+</style>
+
 </body>
 </html>
